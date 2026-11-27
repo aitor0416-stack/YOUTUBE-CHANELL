@@ -1,0 +1,91 @@
+{
+  "titulo": "No lleves dinero encima en GTA 6 💸",
+  "gancho": "NO LLEVES DINERO",
+  "semilla_musica": 32,
+  "descripcion": "En GTA 6, el dinero que llevas encima se pierde si te arrestan o te derrotan 💸\n¿Cuánto dinero has perdido ya? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "No lleves dinero encima en Ge te a seis. Te lo pueden quitar todo.",
+      "subtitulo": "No lleves dinero encima en GTA 6. Te lo pueden quitar todo.",
+      "planos": [
+        "B06",
+        "L13",
+        "A39"
+      ]
+    },
+    {
+      "texto": "Antes de tener banco, si te arrestan o te derrotan, pierdes todo lo que llevas.",
+      "subtitulo": "Antes de tener banco, si te arrestan o te derrotan, lo pierdes todo.",
+      "planos": [
+        "L02",
+        "A32"
+      ]
+    },
+    {
+      "texto": "Las guías lo ponen entre los errores más caros del principio.",
+      "subtitulo": "Las guías lo ponen entre los errores más caros del principio.",
+      "planos": [
+        "B08",
+        "A13"
+      ]
+    },
+    {
+      "texto": "Mientras no tengas banco, escóndelo en las tablas sueltas del suelo del dormitorio de Yeison.",
+      "subtitulo": "Mientras no tengas banco, escóndelo en las tablas sueltas del dormitorio de Jason.",
+      "planos": [
+        "B01",
+        "B05"
+      ]
+    },
+    {
+      "texto": "Y cuando tengas banco, ingresa el dinero en un cajero cuanto antes.",
+      "subtitulo": "Y cuando tengas banco, ingresa el dinero en un cajero cuanto antes.",
+      "planos": [
+        "L16",
+        "L08"
+      ]
+    },
+    {
+      "texto": "Es un consejo aburrido, pero te ahorra horas de robos.",
+      "subtitulo": "Es un consejo aburrido, pero te ahorra horas de robos.",
+      "planos": [
+        "A10",
+        "B09"
+      ]
+    },
+    {
+      "texto": "¿Cuánto dinero has perdido ya?",
+      "subtitulo": "¿Cuánto dinero has perdido ya?",
+      "planos": [
+        "L13",
+        "B06"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Antes de tener cuenta bancaria, si mueres o te arrestan pierdes el dinero que llevas encima",
+      "fuente": "Red Bull, Overgear y mmoculture",
+      "confianza": "Cierto",
+      "url": "https://www.redbull.com/us-en/gta-6-beginners-guide"
+    },
+    {
+      "dato": "Las guías incluyen este fallo entre los errores más costosos del principio",
+      "fuente": "EZG",
+      "confianza": "Probable",
+      "url": "https://www.ezg.com/blog/gta-6-mistakes-to-avoid"
+    },
+    {
+      "dato": "Se puede esconder el dinero en las tablas sueltas del suelo del dormitorio de Jason antes de tener banco",
+      "fuente": "Red Bull y Overgear",
+      "confianza": "Cierto",
+      "url": "https://overgear.com/guides/gta-6/what-you-need-to-know/"
+    },
+    {
+      "dato": "Con banco (BuckMe), se ingresa el dinero en un cajero",
+      "fuente": "Overgear, EZG y NoobFeed",
+      "confianza": "Cierto",
+      "url": "https://www.noobfeed.com/articles/gta-6-open-manage-bank-account"
+    }
+  ]
+}

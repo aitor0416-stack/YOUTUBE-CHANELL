@@ -1,0 +1,91 @@
+{
+  "titulo": "GTA 6 revive el misterio más famoso de GTA 5 👀",
+  "gancho": "MISTERIO CHILIAD",
+  "semilla_musica": 31,
+  "descripcion": "GTA 6 acaba de revivir el misterio del Monte Chiliad de GTA 5 👀\n¿Crees que algún día se resolverá? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Ge te a seis acaba de revivir el misterio más famoso de Ge te a cinco.",
+      "subtitulo": "GTA 6 acaba de revivir el misterio más famoso de GTA 5.",
+      "planos": [
+        "B24",
+        "B25",
+        "B26"
+      ]
+    },
+    {
+      "texto": "Al principio del juego, dos tipos hablan fuera de un bar.",
+      "subtitulo": "Al principio del juego, dos tipos hablan fuera de un bar.",
+      "planos": [
+        "B18",
+        "A09"
+      ]
+    },
+    {
+      "texto": "Hablan del Monte Chíliad, la montaña que obsesionó a los fans de Ge te a cinco.",
+      "subtitulo": "Hablan del Monte Chiliad, la montaña que obsesionó a los fans de GTA 5.",
+      "planos": [
+        "B25",
+        "A12"
+      ]
+    },
+    {
+      "texto": "Dicen que bajo la montaña hay un búnker lleno de jetpacks.",
+      "subtitulo": "Dicen que bajo la montaña hay un búnker lleno de jetpacks.",
+      "planos": [
+        "A13",
+        "B24"
+      ]
+    },
+    {
+      "texto": "Es un guiño al gran misterio que los jugadores llevan años intentando resolver.",
+      "subtitulo": "Es un guiño al gran misterio que llevan años intentando resolver.",
+      "planos": [
+        "B26",
+        "B23"
+      ]
+    },
+    {
+      "texto": "No resuelve nada, pero los fans ya lo han encontrado.",
+      "subtitulo": "No resuelve nada, pero los fans ya lo han encontrado.",
+      "planos": [
+        "A09",
+        "B18"
+      ]
+    },
+    {
+      "texto": "¿Crees que algún día se resolverá?",
+      "subtitulo": "¿Crees que algún día se resolverá?",
+      "planos": [
+        "B25",
+        "B24"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Dos NPCs hablan fuera de un bar al principio del juego",
+      "fuente": "GAMINGbible y Output Lag",
+      "confianza": "Cierto",
+      "url": "https://outputlag.com/guides/gta-6-easter-eggs/"
+    },
+    {
+      "dato": "Hablan del Monte Chiliad (misterio de GTA V)",
+      "fuente": "GAMINGbible, Output Lag y publicaciones de jugadores en Instagram/X",
+      "confianza": "Cierto",
+      "url": "https://www.gamingbible.com/news/gta-6-easter-eggs-778903-20261120"
+    },
+    {
+      "dato": "Mencionan un búnker bajo la montaña con jetpacks",
+      "fuente": "Output Lag y GTA6 Daily Digest",
+      "confianza": "Probable",
+      "url": "https://outputlag.com/guides/gta-6-easter-eggs/"
+    },
+    {
+      "dato": "Es un guiño al misterio de GTA V, que los fans llevan años investigando",
+      "fuente": "Output Lag e Instagram",
+      "confianza": "Probable",
+      "url": "https://outputlag.com/guides/gta-6-easter-eggs/"
+    }
+  ]
+}

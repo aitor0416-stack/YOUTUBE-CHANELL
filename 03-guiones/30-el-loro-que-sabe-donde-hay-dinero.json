@@ -1,0 +1,99 @@
+{
+  "titulo": "El LORO de GTA 6 sabe dónde hay dinero escondido 🦜",
+  "gancho": "EL LORO",
+  "semilla_musica": 30,
+  "descripcion": "Hay un loro en una licorería de los Cayos que te dice dónde hay dinero escondido 🦜\n¿Qué otro animal habría que escuchar? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Hay un loro en Ge te a seis que sabe dónde hay dinero escondido.",
+      "subtitulo": "Hay un loro en GTA 6 que sabe dónde hay dinero escondido.",
+      "planos": [
+        "B01",
+        "L07",
+        "B05"
+      ]
+    },
+    {
+      "texto": "Está dentro de una licorería de los Cayos, en una jaula.",
+      "subtitulo": "Está dentro de una licorería de los Cayos, en una jaula.",
+      "planos": [
+        "B03",
+        "L01"
+      ]
+    },
+    {
+      "texto": "Si te acercas, empieza a hablar de dinero y de un generador.",
+      "subtitulo": "Si te acercas, habla de dinero y de un generador.",
+      "planos": [
+        "B05",
+        "L07"
+      ]
+    },
+    {
+      "texto": "Y lo que dice no es casualidad: es una pista de verdad.",
+      "subtitulo": "Y lo que dice no es casualidad: es una pista de verdad.",
+      "planos": [
+        "A15",
+        "B03"
+      ]
+    },
+    {
+      "texto": "Junto a ese generador encuentras el dinero escondido.",
+      "subtitulo": "Junto a ese generador está el dinero escondido.",
+      "planos": [
+        "A16",
+        "L05"
+      ]
+    },
+    {
+      "texto": "Son exactamente mil doscientos sesenta y cuatro dólares.",
+      "subtitulo": "Son exactamente 1.264 dólares.",
+      "planos": [
+        "L04",
+        "A08"
+      ]
+    },
+    {
+      "texto": "En Vice City, hasta los animales tienen secretos.",
+      "subtitulo": "En Vice City, hasta los animales tienen secretos.",
+      "planos": [
+        "L07",
+        "B37"
+      ]
+    },
+    {
+      "texto": "¿Qué otro animal habría que escuchar?",
+      "subtitulo": "¿Qué otro animal habría que escuchar?",
+      "planos": [
+        "B05",
+        "B01"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Hay un loro en una jaula dentro de una licorería de los Cayos (Three Sheets Liquor)",
+      "fuente": "GTA6Bible y GAMINGbible",
+      "confianza": "Probable",
+      "url": "https://gta6bible.com/gta-6-players-discover-talking-parrot-that-leads-them-to/"
+    },
+    {
+      "dato": "El loro menciona dinero y un generador",
+      "fuente": "GTA6Bible, GAMINGbible y antonline",
+      "confianza": "Probable",
+      "url": "https://www.gamingbible.com/news/gta-6-easter-eggs-778903-20261120"
+    },
+    {
+      "dato": "Junto al generador hay dinero escondido",
+      "fuente": "HeistAtlas y GTA6Bible",
+      "confianza": "Probable",
+      "url": "https://heistatlas.com/en/database/secrets/talking-parrot/"
+    },
+    {
+      "dato": "La cantidad son exactamente 1,264 dólares",
+      "fuente": "GTA6Bible y antonline (Facebook)",
+      "confianza": "Probable",
+      "url": "https://gta6bible.com/gta-6-players-discover-talking-parrot-that-leads-them-to/"
+    }
+  ]
+}
