@@ -1,0 +1,113 @@
+{
+  "titulo": "GTA 6 ya ronda los 55 millones de copias 💰",
+  "gancho": "55 MILLONES",
+  "semilla_musica": 39,
+  "descripcion": "GTA 6 ronda los 55 millones de copias según Sensor Tower, y Take-Two da su cifra oficial del primer día 💰\n¿Llegará a los 100 millones? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Ge te a seis ya ha vendido unos cincuenta y cinco millones de copias.",
+      "subtitulo": "GTA 6 ya ha vendido unos 55 millones de copias.",
+      "planos": [
+        "A15",
+        "B08",
+        "L20"
+      ]
+    },
+    {
+      "texto": "Ojo: es una estimación de Sénsor Táuer, no una cifra oficial.",
+      "subtitulo": "Ojo: es una estimación de Sensor Tower, no una cifra oficial.",
+      "planos": [
+        "A13",
+        "A10"
+      ]
+    },
+    {
+      "texto": "Calculan unos cuatro mil ochocientos diez millones de dólares en ingresos.",
+      "subtitulo": "Calculan unos 4.810 millones de dólares en ingresos.",
+      "planos": [
+        "L15",
+        "A39"
+      ]
+    },
+    {
+      "texto": "Lo oficial: Teik Tu dice que el primer día vendió tres mil setecientos noventa millones de dólares.",
+      "subtitulo": "Lo oficial: Take-Two dice 3.790 millones de dólares el primer día.",
+      "planos": [
+        "B06",
+        "L02",
+        "A31"
+      ]
+    },
+    {
+      "texto": "Y treinta y dos coma cinco millones de copias reservadas antes del estreno.",
+      "subtitulo": "Y 32,5 millones de copias reservadas antes del estreno.",
+      "planos": [
+        "A16",
+        "L05",
+        "B03"
+      ]
+    },
+    {
+      "texto": "Con tanto jugador, otros juegos lo notan: Roblox perdió un veintiséis por ciento en PlayStation, según Sénsor Táuer.",
+      "subtitulo": "Roblox perdió un 26% de jugadores en PlayStation, según Sensor Tower.",
+      "planos": [
+        "L16",
+        "A32"
+      ]
+    },
+    {
+      "texto": "Son cifras que ningún otro lanzamiento ha rozado.",
+      "subtitulo": "Son cifras que ningún otro lanzamiento ha rozado.",
+      "planos": [
+        "A12",
+        "A07"
+      ]
+    },
+    {
+      "texto": "¿Llegará a los cien millones?",
+      "subtitulo": "¿Llegará a los cien millones?",
+      "planos": [
+        "L20",
+        "A15"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Sensor Tower estima unos 55 millones de copias vendidas hasta el 2 de diciembre",
+      "fuente": "Infobae y Retrobroker (vía Forbes/Sensor Tower)",
+      "confianza": "Probable",
+      "url": "https://www.infobae.com/tecno/2026/12/07/gta-vi-arrasa-en-ventas-y-esta-provocando-una-caida-de-jugadores-en-otros-videojuegos/"
+    },
+    {
+      "dato": "Sensor Tower estima 4.810 millones de dólares de ingresos brutos",
+      "fuente": "Infobae y Retrobroker",
+      "confianza": "Probable",
+      "url": "https://retrobroker.com/es-ES/es/blog/ingresos-gta-6-ventas-catalogo-record"
+    },
+    {
+      "dato": "Take-Two indica 3.790 millones de dólares en ventas minoristas el primer día",
+      "fuente": "Hola y Leonida Bay",
+      "confianza": "Probable",
+      "url": "https://www.hola.com/actualidad/20261208939023/gta-vi-cifras-fenomeno-cultural-pulverizado-todos-records-industria-entretenimiento/"
+    },
+    {
+      "dato": "32,5 millones de copias reservadas antes del estreno",
+      "fuente": "Hola y Leonida Bay",
+      "confianza": "Probable",
+      "url": "https://leonidabay.com/ventas-gta-6"
+    },
+    {
+      "dato": "Roblox perdió un 26% de sus jugadores en PlayStation tras el lanzamiento, según Sensor Tower",
+      "fuente": "Infobae",
+      "confianza": "Probable",
+      "url": "https://www.infobae.com/tecno/2026/12/07/gta-vi-arrasa-en-ventas-y-esta-provocando-una-caida-de-jugadores-en-otros-videojuegos/"
+    },
+    {
+      "dato": "Es una de las cifras de lanzamiento más altas de la industria (4.000 millones de dólares en cuatro días)",
+      "fuente": "Hola",
+      "confianza": "Probable",
+      "url": "https://www.hola.com/actualidad/20261208939023/gta-vi-cifras-fenomeno-cultural-pulverizado-todos-records-industria-entretenimiento/"
+    }
+  ]
+}

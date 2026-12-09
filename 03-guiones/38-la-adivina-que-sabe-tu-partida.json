@@ -1,0 +1,107 @@
+{
+  "titulo": "Hay una ADIVINA en GTA 6 que sabe lo que has hecho 🔮",
+  "gancho": "LA ADIVINA",
+  "semilla_musica": 38,
+  "descripcion": "Hay una adivina en GTA 6 que comenta tu progreso, tus secretos y hasta tu dinero 🔮\n¿Qué crees que te diría a ti? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Hay una adivina en Ge te a seis que sabe todo lo que has hecho.",
+      "subtitulo": "Hay una adivina en GTA 6 que sabe todo lo que has hecho.",
+      "planos": [
+        "L13",
+        "B23",
+        "B18"
+      ]
+    },
+    {
+      "texto": "Se llama Rita, y vive en un pueblo de la costa.",
+      "subtitulo": "Se llama Rita, y vive en un pueblo de la costa.",
+      "planos": [
+        "A15",
+        "B01"
+      ]
+    },
+    {
+      "texto": "Si vas de noche, la encuentras por el cartel luminoso de psíquica.",
+      "subtitulo": "Si vas de noche, la encuentras por el cartel luminoso de psíquica.",
+      "planos": [
+        "A12",
+        "B24",
+        "L14"
+      ]
+    },
+    {
+      "texto": "Te sientas, y te hace una lectura, como una vidente de verdad.",
+      "subtitulo": "Te sientas, y te hace una lectura, como una vidente de verdad.",
+      "planos": [
+        "B26",
+        "B25"
+      ]
+    },
+    {
+      "texto": "Pero lo flipante es que habla de tu partida: de tu progreso, de tus secretos y hasta de tu dinero.",
+      "subtitulo": "Pero lo flipante es que habla de tu partida: de tu progreso, de tus secretos y hasta de tu dinero.",
+      "planos": [
+        "L16",
+        "A32",
+        "L08"
+      ]
+    },
+    {
+      "texto": "GameSpot dice que rompe la cuarta pared.",
+      "subtitulo": "GameSpot dice que rompe la cuarta pared.",
+      "planos": [
+        "B23",
+        "B18"
+      ]
+    },
+    {
+      "texto": "Y si vuelves más adelante, te da lecturas nuevas.",
+      "subtitulo": "Y si vuelves más adelante, te da lecturas nuevas.",
+      "planos": [
+        "A09",
+        "B09"
+      ]
+    },
+    {
+      "texto": "¿Qué crees que te diría a ti?",
+      "subtitulo": "¿Qué crees que te diría a ti?",
+      "planos": [
+        "B18",
+        "L13"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Hay una adivina llamada Rita que lee tu partida",
+      "fuente": "GameSpot y The Tab",
+      "confianza": "Cierto",
+      "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/"
+    },
+    {
+      "dato": "Está en un pueblo de la costa (Grayson) y se la encuentra de noche con un cartel de psíquica",
+      "fuente": "GameSpot e Instagram",
+      "confianza": "Probable",
+      "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/"
+    },
+    {
+      "dato": "Sus lecturas comentan el progreso, los secretos descubiertos y el dinero del jugador",
+      "fuente": "GameSpot y The Tab",
+      "confianza": "Cierto",
+      "url": "https://thetab.com/2026/12/09/gta-6-has-a-fortune-teller-who-can-reveal-your-biggest-secrets-so-heres-where-to-find-her"
+    },
+    {
+      "dato": "GameSpot dice que rompe la cuarta pared",
+      "fuente": "GameSpot",
+      "confianza": "Cierto",
+      "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/"
+    },
+    {
+      "dato": "Se puede volver a visitar para oír más lecturas",
+      "fuente": "GameSpot",
+      "confianza": "Probable",
+      "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/"
+    }
+  ]
+}

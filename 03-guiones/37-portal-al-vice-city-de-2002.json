@@ -1,0 +1,108 @@
+{
+  "titulo": "El secreto de GTA 6 que te lleva al Vice City de 2002 🌴",
+  "gancho": "PORTAL A 2002",
+  "semilla_musica": 37,
+  "descripcion": "GTA 6 esconde un portal al Vice City de 2002: camisa de Tommy Vercetti y moto única 🌴\n¿Tú ya lo has hecho? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Ge te a seis esconde un portal al Vais Siti de dos mil dos.",
+      "subtitulo": "GTA 6 esconde un portal al Vice City de 2002.",
+      "planos": [
+        "A17",
+        "A10",
+        "L15"
+      ]
+    },
+    {
+      "texto": "Lo descubrió un youtuber, y ya lo han confirmado varios medios.",
+      "subtitulo": "Lo descubrió un youtuber, y ya lo han confirmado varios medios.",
+      "planos": [
+        "B09",
+        "A13"
+      ]
+    },
+    {
+      "texto": "Para abrirlo, hay que activar unas cajas de interruptores por todo Vice City, en un orden concreto.",
+      "subtitulo": "Para abrirlo, hay que activar unas cajas de interruptores por todo Vice City, en un orden concreto.",
+      "planos": [
+        "A12",
+        "B31",
+        "B08"
+      ]
+    },
+    {
+      "texto": "Y sin pantallas de carga: si usas el viaje rápido, el secreto se rompe y empiezas de nuevo.",
+      "subtitulo": "Y sin pantallas de carga: si usas el viaje rápido, el secreto se rompe y empiezas de nuevo.",
+      "planos": [
+        "L02",
+        "B02",
+        "A39"
+      ]
+    },
+    {
+      "texto": "Si lo consigues, viajas al Málibu Club del Vice City original.",
+      "subtitulo": "Si lo consigues, viajas al Malibu Club del Vice City original.",
+      "planos": [
+        "B25",
+        "A09",
+        "L14"
+      ]
+    },
+    {
+      "texto": "Y al volver, te llevas la camisa hawaiana de Tomi Vercheti y una moto única.",
+      "subtitulo": "Y al volver, te llevas la camisa hawaiana de Tommy Vercetti y una moto única.",
+      "planos": [
+        "L16",
+        "L08"
+      ]
+    },
+    {
+      "texto": "Un guiño enorme a los fans de toda la vida.",
+      "subtitulo": "Un guiño enorme a los fans de toda la vida.",
+      "planos": [
+        "A07",
+        "B06"
+      ]
+    },
+    {
+      "texto": "¿Tú ya lo has hecho?",
+      "subtitulo": "¿Tú ya lo has hecho?",
+      "planos": [
+        "A10",
+        "A17"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Hay un easter egg que lleva al jugador a una versión retro de Vice City (el Malibu Club de GTA Vice City, 2002)",
+      "fuente": "Vice, Mobalytics y Radio Times",
+      "confianza": "Cierto",
+      "url": "https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/"
+    },
+    {
+      "dato": "Lo descubrió un youtuber",
+      "fuente": "Vice",
+      "confianza": "Probable",
+      "url": "https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/"
+    },
+    {
+      "dato": "Se activa visitando subestaciones eléctricas por Vice City y usando sus cajas de interruptores en un orden concreto",
+      "fuente": "Mobalytics, Push Square, VGC y GameRant",
+      "confianza": "Cierto",
+      "url": "https://www.pushsquare.com/guides/gta-6-vice-city-easter-egg-walkthrough"
+    },
+    {
+      "dato": "Si usas el viaje rápido o la conducción automática, el easter egg se rompe y hay que reiniciarlo",
+      "fuente": "VGC y Mobalytics",
+      "confianza": "Cierto",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/"
+    },
+    {
+      "dato": "La recompensa es la camisa hawaiana de Tommy Vercetti y una moto única",
+      "fuente": "Mobalytics y Conquest Capped",
+      "confianza": "Cierto",
+      "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-tommy-vercetti-easter-egg"
+    }
+  ]
+}

@@ -234,7 +234,8 @@ def segmento_trailer(p, fuentes, dur, salida, i, offset):
           f"scale=w='{zoom}':h=-2:eval=frame,crop={W}:{H},"
           "eq=contrast=1.07:saturation=1.2,fps=30,setsar=1,format=yuv420p")
     trailer = os.path.join(os.environ["TRAILERS_DIR"], p["src"] + ".mp4")
-    sh("ffmpeg", "-y", "-ss", f"{ini:.3f}", "-i", trailer, "-t", f"{dur:.3f}", "-an", "-vf", vf,
+    # -t = lo que hace falta del tráiler (dur/lento): si leyera más, se colaría lo que viene tras el plano (p. ej. el logo de Rockstar)
+    sh("ffmpeg", "-y", "-ss", f"{ini:.3f}", "-i", trailer, "-t", f"{dur / lento:.3f}", "-an", "-vf", vf,
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
 
 

@@ -1,0 +1,105 @@
+{
+  "titulo": "Rockstar actualiza GTA 6: esto es lo que cambia 🛠️",
+  "gancho": "NUEVO PARCHE",
+  "semilla_musica": 35,
+  "descripcion": "Rockstar acaba de lanzar el parche del 8 de diciembre de GTA 6: autoguardado, misiones bloqueadas y nivel de búsqueda 🛠️\n¿Te había pasado alguno de estos fallos? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Rockstar acaba de actualizar Ge te a seis. Esto es lo que cambia.",
+      "subtitulo": "Rockstar acaba de actualizar GTA 6. Esto es lo que cambia.",
+      "planos": [
+        "A12",
+        "B31",
+        "A13"
+      ]
+    },
+    {
+      "texto": "Es la tercera actualización con notas oficiales desde el lanzamiento.",
+      "subtitulo": "Es la tercera actualización con notas oficiales desde el lanzamiento.",
+      "planos": [
+        "L15",
+        "A39"
+      ]
+    },
+    {
+      "texto": "Arregla el autoguardado, que fallaba y podía hacerte perder progreso.",
+      "subtitulo": "Arregla el autoguardado, que fallaba y podía hacerte perder progreso.",
+      "planos": [
+        "A10",
+        "B02"
+      ]
+    },
+    {
+      "texto": "Corrige tres errores que podían bloquearte en ciertas misiones.",
+      "subtitulo": "Corrige tres errores que podían bloquearte en ciertas misiones.",
+      "planos": [
+        "L02",
+        "B06"
+      ]
+    },
+    {
+      "texto": "Y arregla un fallo que hacía que el nivel de búsqueda de la policía no se aplicara bien.",
+      "subtitulo": "Y arregla un fallo que hacía que el nivel de búsqueda no se aplicara bien.",
+      "planos": [
+        "A31",
+        "A32"
+      ]
+    },
+    {
+      "texto": "Es para PS cinco y Xbox Series, y ya se puede descargar.",
+      "subtitulo": "Es para PS5 y Xbox Series, y ya se puede descargar.",
+      "planos": [
+        "B08",
+        "A15"
+      ]
+    },
+    {
+      "texto": "Si te habías quedado atascado, actualiza antes de volver a jugar.",
+      "subtitulo": "Si te habías quedado atascado, actualiza antes de volver a jugar.",
+      "planos": [
+        "L08",
+        "B05"
+      ]
+    },
+    {
+      "texto": "¿Te había pasado alguno de estos fallos?",
+      "subtitulo": "¿Te había pasado alguno de estos fallos?",
+      "planos": [
+        "A16",
+        "A12"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Es la tercera actualización con notas oficiales desde el lanzamiento",
+      "fuente": "Infobae y Root Nation",
+      "confianza": "Cierto",
+      "url": "https://www.infobae.com/tecno/2026/12/09/cuando-llegaria-la-proxima-actualizacion-de-gta-6-las-fechas-que-esperan-los-jugadores-antes-de-navidad/"
+    },
+    {
+      "dato": "Corrige un error que impedía que el autoguardado funcionara bien y evita perder progreso",
+      "fuente": "Vandal y 3DJuegos",
+      "confianza": "Cierto",
+      "url": "https://vandal.elespanol.com/noticia/2026342013/rockstar-actualiza-gta-6-cuanto-ocupa-y-que-cambia-exactamente-en-el-nuevo-parche-930087001/"
+    },
+    {
+      "dato": "Corrige tres errores que podían impedir progresar en ciertas misiones",
+      "fuente": "Vandal e iXBT",
+      "confianza": "Cierto",
+      "url": "https://ixbt.games/es/news/2026/12/09/gta-vi-recibe-un-nuevo-parche-rockstar-corrigio-los-principales-errores.html"
+    },
+    {
+      "dato": "Arregla un fallo por el que los niveles de búsqueda no se aplicaban bien",
+      "fuente": "Vandal, IGN y El Confidencial",
+      "confianza": "Cierto",
+      "url": "https://www.elconfidencial.com/tecnologia/2026-12-09/gta-6-actualizacion-parche-8-diciembre-cambios-descargar-ps5-xbox-1qrt_4480443/"
+    },
+    {
+      "dato": "El parche está disponible para PS5 y Xbox Series X|S desde el 8 de diciembre",
+      "fuente": "IGN y La Razón",
+      "confianza": "Cierto",
+      "url": "https://www.ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs"
+    }
+  ]
+}

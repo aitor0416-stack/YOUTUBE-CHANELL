@@ -1,0 +1,100 @@
+{
+  "titulo": "Mañana se decide si GTA 6 gana el GOTY 🏆",
+  "gancho": "MAÑANA, EL GOTY",
+  "semilla_musica": 34,
+  "descripcion": "Mañana jueves 10 de diciembre se decide si GTA 6 gana el Juego del Año en los Game Awards 🏆\n¿Ganará GTA 6? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Mañana se decide si Ge te a seis gana el Juego del Año.",
+      "subtitulo": "Mañana se decide si GTA 6 gana el Juego del Año.",
+      "planos": [
+        "A09",
+        "B25",
+        "L14"
+      ]
+    },
+    {
+      "texto": "Llega a los Gueim Auards con ocho nominaciones, más que ningún otro juego.",
+      "subtitulo": "Llega a los Game Awards con 8 nominaciones, más que ningún otro.",
+      "planos": [
+        "L18",
+        "A13"
+      ]
+    },
+    {
+      "texto": "Y para el premio gordo compite contra otros cinco juegos.",
+      "subtitulo": "Y para el premio gordo compite contra otros cinco juegos.",
+      "planos": [
+        "B08",
+        "A10"
+      ]
+    },
+    {
+      "texto": "Entre ellos, Résident Ívil Réquiem, cero cero siete Ferst Láit, y hasta Zélda Ocarina of Táim.",
+      "subtitulo": "Entre ellos, Resident Evil Requiem, 007 First Light, y hasta Zelda Ocarina of Time.",
+      "planos": [
+        "L16",
+        "B09",
+        "A16"
+      ]
+    },
+    {
+      "texto": "Es lo más parecido a los Óscar de los videojuegos.",
+      "subtitulo": "Es lo más parecido a los Óscar de los videojuegos.",
+      "planos": [
+        "B23",
+        "L13"
+      ]
+    },
+    {
+      "texto": "La gala es mañana, jueves diez de diciembre, en Los Ángeles.",
+      "subtitulo": "La gala es mañana, jueves 10 de diciembre, en Los Ángeles.",
+      "planos": [
+        "A07",
+        "L08"
+      ]
+    },
+    {
+      "texto": "Mañana lo sabremos.",
+      "subtitulo": "Mañana lo sabremos.",
+      "planos": [
+        "B26",
+        "A12"
+      ]
+    },
+    {
+      "texto": "¿Ganará Ge te a seis?",
+      "subtitulo": "¿Ganará GTA 6?",
+      "planos": [
+        "A17",
+        "A09"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "GTA 6 llega a los Game Awards 2026 con 8 nominaciones, la que más tiene",
+      "fuente": "Bloomberg Línea, El Imparcial y Diario Extra",
+      "confianza": "Cierto",
+      "url": "https://www.bloomberglinea.com/estilo-de-vida/game-awards-2026-los-seis-juegos-que-compiten-por-el-juego-del-ano-y-cuanto-cuesta-cada-uno/"
+    },
+    {
+      "dato": "Compite por el Juego del Año con otros cinco: Control Resonant, Phantom Blade Zero, Resident Evil Requiem, 007 First Light y Zelda Ocarina of Time",
+      "fuente": "El Imparcial, La Tercera y Bloomberg Línea",
+      "confianza": "Cierto",
+      "url": "https://www.elimparcial.com/tecnologia/2026/12/04/the-game-awards-2026-gta-6-encabeza-las-nominaciones-y-se-esperan-anuncios-de-nuevos-videojuegos/"
+    },
+    {
+      "dato": "La gala es el jueves 10 de diciembre en el Peacock Theater de Los Ángeles",
+      "fuente": "La Tercera y Bloomberg Línea",
+      "confianza": "Cierto",
+      "url": "https://www.latercera.com/tecnologia/noticia/gta-vi-versus-zelda-los-6-nominados-a-goty-en-the-game-awards-2026/"
+    },
+    {
+      "dato": "Los Game Awards se describen como los Óscar de los videojuegos",
+      "fuente": "Diario Extra Ecuador",
+      "confianza": "Probable",
+      "url": "https://www.extra.ec/noticia/tecnologia/gta-6-llega-oscar-videojuegos-ocho-nominaciones-consolidar-reinado-170286.html"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "titulo": "GTA 6 NO ha sufrido un downgrade gráfico 🎮",
+  "gancho": "¿DOWNGRADE?",
+  "semilla_musica": 36,
+  "descripcion": "Dicen que GTA 6 se ve peor tras los parches. Digital Foundry lo comprobó y no es cierto 🎮\n¿Has notado algún cambio tú? 👇\n\nImágenes: tráileres oficiales de Rockstar Games. Voz sintética.\n\n#gta6 #gtavi #vicecity #rockstargames #shorts",
+  "escenas": [
+    {
+      "texto": "Dicen que Ge te a seis se ve peor tras los parches. Es falso.",
+      "subtitulo": "Dicen que GTA 6 se ve peor tras los parches. Es falso.",
+      "planos": [
+        "A16",
+        "A07",
+        "B09"
+      ]
+    },
+    {
+      "texto": "Algunos jugadores veían peores texturas y sombras en sus capturas.",
+      "subtitulo": "Algunos jugadores veían peores texturas y sombras en sus capturas.",
+      "planos": [
+        "L05",
+        "B03"
+      ]
+    },
+    {
+      "texto": "Así que Dígital Fáundri lo probó en PS cinco Pro, PS cinco y Xbox Series equis.",
+      "subtitulo": "Así que Digital Foundry lo probó en PS5 Pro, PS5 y Xbox Series X.",
+      "planos": [
+        "A08",
+        "L04"
+      ]
+    },
+    {
+      "texto": "Compararon dos versiones del juego y el resultado fue prácticamente idéntico.",
+      "subtitulo": "Compararon dos versiones del juego y el resultado fue prácticamente idéntico.",
+      "planos": [
+        "B19",
+        "B20"
+      ]
+    },
+    {
+      "texto": "Conclusión: no hay daungreid. Sombras, texturas e iluminación se mantienen.",
+      "subtitulo": "Conclusión: no hay downgrade. Sombras, texturas e iluminación se mantienen.",
+      "planos": [
+        "A15",
+        "B08"
+      ]
+    },
+    {
+      "texto": "Entonces, ¿por qué parece peor? Por el clima.",
+      "subtitulo": "Entonces, ¿por qué parece peor? Por el clima.",
+      "planos": [
+        "A17",
+        "L20"
+      ]
+    },
+    {
+      "texto": "El primer parche cambió la variedad del tiempo, y las nubes cambian la luz y las sombras.",
+      "subtitulo": "El primer parche cambió la variedad del tiempo, y las nubes cambian la luz y las sombras.",
+      "planos": [
+        "B03",
+        "L05"
+      ]
+    },
+    {
+      "texto": "Así que antes de quejarte, compara con el mismo clima.",
+      "subtitulo": "Así que antes de quejarte, compara con el mismo clima.",
+      "planos": [
+        "A07",
+        "B20"
+      ]
+    },
+    {
+      "texto": "¿Tú has notado algún cambio?",
+      "subtitulo": "¿Tú has notado algún cambio?",
+      "planos": [
+        "A07",
+        "A16"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Digital Foundry probó el juego en PS5 Pro, PS5 y Xbox Series X y concluyó que no hay downgrade gráfico",
+      "fuente": "Digital Foundry y Hobby Consolas",
+      "confianza": "Cierto",
+      "url": "https://www.hobbyconsolas.com/videojuegos/se-ve-peor-gta-6-tras-recibir-los-parches-digital-foundry-pone-fin-los-rumores-con-una-explicacion-muy-sencilla_7068378_0.html"
+    },
+    {
+      "dato": "Los jugadores se quejaban de texturas menos definidas y peores sombras tras los parches",
+      "fuente": "Hobby Consolas",
+      "confianza": "Cierto",
+      "url": "https://www.hobbyconsolas.com/videojuegos/se-ve-peor-gta-6-tras-recibir-los-parches-digital-foundry-pone-fin-los-rumores-con-una-explicacion-muy-sencilla_7068378_0.html"
+    },
+    {
+      "dato": "Resultados prácticamente idénticos entre dos versiones del juego; sombras, texturas e iluminación sin cambios",
+      "fuente": "Hobby Consolas",
+      "confianza": "Cierto",
+      "url": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test"
+    },
+    {
+      "dato": "La causa aparente es el sistema meteorológico: el primer parche ajustó la variedad del clima y las nubes cambian luz y sombras",
+      "fuente": "Hobby Consolas",
+      "confianza": "Probable",
+      "url": "https://www.hobbyconsolas.com/videojuegos/se-ve-peor-gta-6-tras-recibir-los-parches-digital-foundry-pone-fin-los-rumores-con-una-explicacion-muy-sencilla_7068378_0.html"
+    },
+    {
+      "dato": "Digital Foundry echó por tierra las acusaciones de downgrade",
+      "fuente": "3DJuegos e iXBT",
+      "confianza": "Cierto",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-mejora-graficos-gta-6-su-nueva-actualizacion-tambien-ajusta-sistema-guardado-todo-que-tienes-que-saber"
+    }
+  ]
+}
