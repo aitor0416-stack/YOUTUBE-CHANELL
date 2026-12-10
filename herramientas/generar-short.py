@@ -21,7 +21,7 @@ Planos: id del catálogo 02-referencias/planos-trailers.json, "tag:<etiqueta>" (
 sin repetir) o "imagen:<archivo>" de 04-assets/clips-fuente/gta6-oficial.
 
 Variables de entorno:
-  VOZ_MOTOR        kokoro (por defecto) | coqui
+  VOZ_MOTOR        kokoro (por defecto) | coqui | piper (voz de España; PIPER_DIR, PIPER_MODELO, PIPER_TEMPO)
   KOKORO_DIR       carpeta con kokoro-v1.0.onnx y voices-v1.0.bin; KOKORO_VOZ (em_santa por defecto)
   COQUI_MODEL_DIR  carpeta del modelo Coqui (si VOZ_MOTOR=coqui)
   TRAILERS_DIR     carpeta con launch.mp4, t1.mp4, t2.mp4 (tráileres oficiales en 4K)
@@ -78,6 +78,18 @@ def sintetizar(escenas, tmp):
             s, sr = k.create(texto, voice=voz, speed=1.12, lang="es")
             sf.write(ruta, s, sr)
         tempo = TEMPO_VOZ
+    elif motor == "piper":
+        # Piper (voz de España, p. ej. es_ES-davefx-medium, licencia CC0) vive en su propio venv:
+        # se llama por subprocess para no mezclar dependencias con Kokoro.
+        d = os.environ.get("PIPER_DIR", os.path.expanduser("~/voz-tts/piper"))
+        py = os.path.join(d, "venv", "bin", "python")
+        modelo = os.path.join(d, os.environ.get("PIPER_MODELO", "es_ES-davefx-medium.onnx"))
+        codigo = ("import sys,wave;from piper import PiperVoice;v=PiperVoice.load(sys.argv[1]);"
+                  "w=wave.open(sys.argv[3],'wb');v.synthesize_wav(sys.argv[2],w);w.close()")
+
+        def decir(texto, ruta):
+            sh(py, "-I", "-W", "ignore", "-c", codigo, modelo, texto, ruta)
+        tempo = float(os.environ.get("PIPER_TEMPO", "1.08"))
     else:
         from TTS.api import TTS
         d = os.environ["COQUI_MODEL_DIR"]

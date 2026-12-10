@@ -16,6 +16,7 @@ Objetivo: canal sin cara de Shorts/TikTok sobre GTA 6 para el público hispano, 
 
 ## Decisiones
 - Mercado: todo el mundo hispano, español neutro.
+- Voz del canal de EMPRESAS (decisión de Aitor 2026-12-10): Piper `es_ES-davefx-medium` (español de España, licencia CC0, una voz masculina). Uso: `VOZ_MOTOR=piper herramientas/producir.sh ...`. Instalación en sesión nueva (HuggingFace ya responde): `python3 -m venv ~/voz-tts/piper/venv && ~/voz-tts/piper/venv/bin/pip install piper-tts` y bajar `es_ES-davefx-medium.onnx` y `.onnx.json` de `https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/` a `~/voz-tts/piper/`. Piper hace pausas distintas a Kokoro: tras generar, ajustar comas para quitar los DESFASADO de verificar-sync.py.
 - Voz: sintética Kokoro (`em_santa`, modelo Apache-2.0 desde GitHub thewh1teagle/kokoro-onnx releases model-files-v1.0) por defecto; Coqui css10 como alternativa (VOZ_MOTOR=coqui). Opción: su voz → `herramientas/limpiar-voz.sh`, o su timbre vía FreeVC.
 - Playwright MCP: necesita `ln -sf /opt/pw-browsers/chromium-1194/chrome-linux/chrome /opt/google/chrome/chrome` (no persiste entre sesiones).
 - Presupuesto 0 €. Tiempo: horas sueltas + finde.
